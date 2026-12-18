@@ -111,8 +111,8 @@ export const ui = {
     eyebrow: { fr: 'Projets', en: 'Projects' },
     title: { fr: 'Ce que j’ai construit', en: 'What I have built' },
     intro: {
-      fr: 'Des projets concrets, menés seule, en équipe ou en entreprise : BI et data engineering, Big Data, full-stack temps réel, microservices, application métier en stage et solution web + mobile.',
-      en: 'Real-world projects, built solo, in teams or in a company: BI and data engineering, Big Data, real-time full-stack, microservices, a business application during an internship and a web + mobile solution.',
+      fr: 'Des projets concrets, menés seule, en équipe ou en entreprise : BI et data engineering, recommandation Big Data, full-stack temps réel, microservices, application métier en stage et solution web + mobile.',
+      en: 'Real-world projects, built solo, in teams or in a company: BI and data engineering, Big Data recommendation, real-time full-stack, microservices, a business application during an internship and a web + mobile solution.',
     },
     role: { fr: 'Mon rôle', en: 'My role' },
     code: { fr: 'Code', en: 'Code' },
@@ -349,15 +349,20 @@ export const projects: Project[] = [
     repoUrl: 'https://github.com/maryam-OUBLAL/souss-massa-agri-insights',
   },
   {
-    id: 'big-data-spark',
+    id: 'reco-ecommerce',
     icon: 'database',
-    title: { fr: 'Big Data avec Spark — cluster Docker & Spark MLlib', en: 'Big Data with Spark — Docker cluster & Spark MLlib' },
-    context: { fr: 'Master · module Big Data', en: 'MSc · Big Data course' },
+    title: { fr: 'Recommandation de produits e-commerce — Big Data', en: 'E-commerce product recommendation — Big Data' },
+    context: { fr: 'Master · module Big Data · équipe de 4', en: 'MSc · Big Data course · team of 4' },
     description: {
-      fr: "Cluster Spark (master, worker) et Jupyter conteneurisés avec Docker, traitements distribués en PySpark et manipulations Hadoop. Sur ce cluster : prédiction d'octroi de crédit bancaire avec Spark MLlib et analyse de sentiment de textes en arabe (Word2Vec, TensorFlow).",
-      en: 'A Spark cluster (master, worker) and Jupyter containerised with Docker, distributed processing with PySpark and Hadoop operations. On this cluster: bank loan approval prediction with Spark MLlib and sentiment analysis of Arabic texts (Word2Vec, TensorFlow).',
+      fr: "Plateforme Big Data qui exploite l'historique de navigation et d'achat d'un site marchand pour produire des recommandations par client et des règles « souvent achetés ensemble ». Ingestion Kafka, data lake MinIO, lakehouse Apache Hudi (zones Bronze, Silver, Gold), Spark MLlib (ALS, FPGrowth), orchestration Airflow et tableau de bord Streamlit, le tout dans un seul docker-compose.",
+      en: 'Big Data platform that uses an online shop’s browsing and purchase history to produce per-customer recommendations and “frequently bought together” rules. Kafka ingestion, MinIO data lake, Apache Hudi lakehouse (Bronze, Silver, Gold zones), Spark MLlib (ALS, FPGrowth), Airflow orchestration and a Streamlit dashboard, all in a single docker-compose.',
     },
-    tech: ['Apache Spark', 'PySpark', 'Spark MLlib', 'Hadoop', 'Docker', 'Jupyter', 'TensorFlow'],
+    role: {
+      fr: 'Responsable du Data Lake et du Lakehouse : jobs Spark Structured Streaming Kafka → Bronze, nettoyage, quarantaine et upsert Hudi vers Silver, tables Gold d’entrée du ML, démonstration des fonctions Hudi (timeline, lecture incrémentale, time travel) et tests unitaires.',
+      en: 'Owner of the Data Lake and Lakehouse: Spark Structured Streaming jobs Kafka → Bronze, cleaning, quarantine and Hudi upserts into Silver, Gold tables feeding the ML, demo of Hudi features (timeline, incremental reads, time travel) and unit tests.',
+    },
+    tech: ['Apache Spark', 'Kafka', 'Apache Hudi', 'MinIO', 'Spark MLlib', 'Airflow', 'Streamlit', 'Docker'],
+    repoUrl: 'https://github.com/MohamedLouhabi/il08-reco-ecommerce',
   },
   {
     id: 'samu-link',
