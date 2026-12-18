@@ -1,4 +1,4 @@
-import { Ambulance, ArrowUpRight, Boxes, Car, Dumbbell, type LucideIcon } from 'lucide-react'
+import { Ambulance, ArrowUpRight, Boxes, Car, Database, Dumbbell, Wheat, type LucideIcon } from 'lucide-react'
 import { ui } from '../data/content'
 import type { Project, ProjectIcon } from '../data/types'
 import { useLang } from '../i18n/LanguageContext'
@@ -10,6 +10,8 @@ const projectIcons: Record<ProjectIcon, LucideIcon> = {
   car: Car,
   boxes: Boxes,
   dumbbell: Dumbbell,
+  wheat: Wheat,
+  database: Database,
 }
 
 function Links({ project }: { project: Project }) {

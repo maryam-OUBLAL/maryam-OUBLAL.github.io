@@ -4,7 +4,7 @@ export type Localized = { fr: string; en: string }
 export type Lang = 'fr' | 'en'
 
 /** Icône du visuel de la carte projet (voir le mapping dans components/ProjectCard.tsx). */
-export type ProjectIcon = 'ambulance' | 'car' | 'boxes' | 'dumbbell'
+export type ProjectIcon = 'ambulance' | 'car' | 'boxes' | 'dumbbell' | 'wheat' | 'database'
 
 export type Project = {
   /** Identifiant unique (sert de clé React). */

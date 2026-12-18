@@ -111,8 +111,8 @@ export const ui = {
     eyebrow: { fr: 'Projets', en: 'Projects' },
     title: { fr: 'Ce que j’ai construit', en: 'What I have built' },
     intro: {
-      fr: 'Quatre projets concrets, menés en équipe ou en entreprise : full-stack temps réel, microservices, application métier en stage et solution web + mobile.',
-      en: 'Four real-world projects, built in teams or in a company: real-time full-stack, microservices, a business application during an internship and a web + mobile solution.',
+      fr: 'Des projets concrets, menés seule, en équipe ou en entreprise : BI et data engineering, Big Data, full-stack temps réel, microservices, application métier en stage et solution web + mobile.',
+      en: 'Real-world projects, built solo, in teams or in a company: BI and data engineering, Big Data, real-time full-stack, microservices, a business application during an internship and a web + mobile solution.',
     },
     role: { fr: 'Mon rôle', en: 'My role' },
     code: { fr: 'Code', en: 'Code' },
@@ -246,6 +246,8 @@ export const skillGroups: SkillGroup[] = [
       'Apache Spark / PySpark',
       'Spark MLlib',
       'Jupyter',
+      'pandas',
+      'Metabase',
       'scikit-learn',
       { fr: 'KNN, SVM, Naïve Bayes', en: 'KNN, SVM, Naïve Bayes' },
       { fr: 'Arbres de décision, K-Means', en: 'Decision trees, K-Means' },
@@ -330,6 +332,33 @@ export const skillGroups: SkillGroup[] = [
 /* ------------------------------------------------------------------ */
 
 export const projects: Project[] = [
+  {
+    id: 'souss-massa-agri-insights',
+    icon: 'wheat',
+    title: { fr: 'Souss-Massa Agri Insights — BI & data engineering', en: 'Souss-Massa Agri Insights — BI & data engineering' },
+    context: { fr: 'Projet personnel · BI & data', en: 'Personal project · BI & data' },
+    description: {
+      fr: "Tableau de bord décisionnel sur l'agriculture du Souss-Massa : comment la pluie influence-t-elle la production ? Ingestion de la météo Open-Meteo et des données FAOSTAT, entrepôt PostgreSQL en 3 couches (raw, staging, marts) et tableaux de bord Metabase. Résultat clé : la production d'agrumes est corrélée à +0,54 avec la pluie de l'année précédente.",
+      en: 'Decision dashboard on agriculture in the Souss-Massa region: how does rainfall affect production? Ingestion of Open-Meteo weather and FAOSTAT data, a 3-layer PostgreSQL warehouse (raw, staging, marts) and Metabase dashboards. Key finding: citrus production correlates at +0.54 with the previous year’s rainfall.',
+    },
+    role: {
+      fr: 'Conception et réalisation complètes : scripts d’ingestion Python, modélisation de l’entrepôt, vues SQL (agrégations, pivot, fonctions de fenêtre LAG, CORR), tableaux de bord avec KPI et filtres interactifs.',
+      en: 'End-to-end design and build: Python ingestion scripts, warehouse modelling, SQL views (aggregations, pivots, LAG and CORR window functions), dashboards with KPIs and interactive filters.',
+    },
+    tech: ['Python', 'pandas', 'PostgreSQL', 'SQL', 'Docker', 'Metabase'],
+    repoUrl: 'https://github.com/maryam-OUBLAL/souss-massa-agri-insights',
+  },
+  {
+    id: 'big-data-spark',
+    icon: 'database',
+    title: { fr: 'Big Data avec Spark — cluster Docker & Spark MLlib', en: 'Big Data with Spark — Docker cluster & Spark MLlib' },
+    context: { fr: 'Master · module Big Data', en: 'MSc · Big Data course' },
+    description: {
+      fr: "Cluster Spark (master, worker) et Jupyter conteneurisés avec Docker, traitements distribués en PySpark et manipulations Hadoop. Sur ce cluster : prédiction d'octroi de crédit bancaire avec Spark MLlib et analyse de sentiment de textes en arabe (Word2Vec, TensorFlow).",
+      en: 'A Spark cluster (master, worker) and Jupyter containerised with Docker, distributed processing with PySpark and Hadoop operations. On this cluster: bank loan approval prediction with Spark MLlib and sentiment analysis of Arabic texts (Word2Vec, TensorFlow).',
+    },
+    tech: ['Apache Spark', 'PySpark', 'Spark MLlib', 'Hadoop', 'Docker', 'Jupyter', 'TensorFlow'],
+  },
   {
     id: 'samu-link',
     icon: 'ambulance',
